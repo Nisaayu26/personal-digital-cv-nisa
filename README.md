@@ -2,7 +2,7 @@
 
 Website CV pribadi bertema **feminin soft pink** dengan sentuhan telekomunikasi, dibuat untuk tugas mata kuliah **Manajemen Jaringan Telekomunikasi** dengan metode **Vibe Coding** (AI-Assisted Development).
 
-🔗 **Website:** _isi link Vercel_
+🔗 **Website:** https://personal-digital-cv-nisa.vercel.app/
 🧑‍💻 **AI Coding yang digunakan:** Claude (Anthropic)
 
 ## Fitur
